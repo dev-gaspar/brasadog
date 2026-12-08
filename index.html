@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Brasadog · Perros y asados en Severá</title>
-<meta name="description" content="Perro a 3.000, perro especial a 5.000, asado con patacón a 12.000. Domicilio gratis desde 4 perros. Pide por WhatsApp al 312 808 6351.">
+<meta name="description" content="Perro a 3.000, perro especial a 5.000, asado con patacón a 12.000. Domicilio gratis desde 4 perros especiales. Pide por WhatsApp al 312 808 6351.">
 <meta property="og:title" content="Brasadog · Perros y asados en Severá">
-<meta property="og:description" content="Perro a 3.000, perro especial a 5.000, asado con patacón a 12.000. Domicilio gratis desde 4 perros. Pide por WhatsApp al 312 808 6351.">
+<meta property="og:description" content="Perro a 3.000, perro especial a 5.000, asado con patacón a 12.000. Domicilio gratis desde 4 perros especiales. Pide por WhatsApp al 312 808 6351.">
 <meta property="og:image" content="https://dev-gaspar.github.io/brasadog/img/perro-y-asado.jpg">
 <meta property="og:url" content="https://dev-gaspar.github.io/brasadog/">
 <meta name="theme-color" content="#1c1714">
@@ -47,29 +47,40 @@ h1 span{color:#e8461e}
 .nombre{flex:1;font-size:1.05rem;font-weight:700}
 .precio{font-size:1.5rem;line-height:1}
 .oferta{border:0;border-radius:.9rem;background:#fff0d4;margin:.55rem -.5rem 0;padding:.3rem .5rem}
+.oferta small{display:block;margin-top:.1rem;font-size:.8rem;font-weight:600;color:#6b5d52}
 .icono{width:2.3rem;height:2.3rem;flex:none;display:grid;place-items:center;border-radius:50%;
        background:#ffb020;font-size:1.15rem}
 mark{background:linear-gradient(transparent 58%,#ffc94d 58%);color:inherit;padding:0 .08em}
+/* la pista va afuera del botón, con un piquito que lo señala, y brinca con él: así se ve cuál hay que tocar */
+.pedir{position:sticky;bottom:calc(1rem + env(safe-area-inset-bottom));margin-top:auto;display:flex;
+       flex-direction:column;align-items:center;gap:.5rem;animation:brinca 2.6s ease-in-out 1s infinite}
+.pista{position:relative;padding:.38rem .95rem .32rem;border-radius:99px;background:#1c1714;color:#fff;
+       font-size:.95rem;font-weight:700;line-height:1.1}
+.pista::after{content:"";position:absolute;top:100%;left:50%;margin-left:-.45rem;border:.45rem solid transparent;
+              border-bottom:0;border-top-color:#1c1714}
 /* letra blanca sobre el verde de WhatsApp, como el botón oficial; ese par contrasta poco (2 a 1), así que va en
    negrita y con una sombra verde oscura que la despega del fondo */
-.wa{position:sticky;bottom:calc(1rem + env(safe-area-inset-bottom));margin-top:auto;display:flex;align-items:center;
-    justify-content:center;gap:.7rem;min-height:4.2rem;padding:.55rem 1.2rem;border-radius:99px;background:#25d366;
-    color:#fff;text-shadow:0 .06rem .2rem rgba(0,64,28,.5);box-shadow:0 .3rem .8rem rgba(17,27,33,.28);
-    animation:brinca 2.6s ease-in-out 1s infinite}
+.wa{align-self:stretch;display:flex;align-items:center;justify-content:center;gap:.7rem;min-height:4.2rem;
+    padding:.55rem 1.2rem;border-radius:99px;background:#25d366;color:#fff;
+    text-shadow:0 .06rem .2rem rgba(0,64,28,.5);box-shadow:0 .3rem .8rem rgba(17,27,33,.28);
+    animation:sombra 2.6s ease-in-out 1s infinite}
 .wa img{width:2.2rem;height:2.2rem;flex:none}
-.wa span{display:flex;flex-direction:column;line-height:1.1}
 .wa b{font-size:1.4rem;font-weight:800}
-.wa small{font-size:.95rem;font-weight:700}
-.wa:hover{filter:brightness(1.05)}
-.wa:active{animation:none;transform:scale(.97)}
+.pedir:hover .wa{filter:brightness(1.05)}
+.pedir:active,.pedir:active .wa{animation:none}
+.pedir:active .wa{transform:scale(.97)}
 /* un brinco corto, con un rebote chico, y quieto el resto del tiempo; la sombra se aleja cuando sube */
 @keyframes brinca{
-  0%,56%,100%{transform:translateY(0);box-shadow:0 .3rem .8rem rgba(17,27,33,.28)}
-  66%{transform:translateY(-.45rem);box-shadow:0 .75rem 1.2rem rgba(17,27,33,.16)}
-  76%{transform:translateY(0) scale(1.015,.97);box-shadow:0 .25rem .7rem rgba(17,27,33,.3)}
+  0%,56%,100%{transform:translateY(0)}
+  66%{transform:translateY(-.45rem)}
+  76%{transform:translateY(0) scale(1.015,.97)}
   84%{transform:translateY(-.14rem)}
   91%{transform:translateY(0)}}
-@media (prefers-reduced-motion:reduce){.wa{animation:none}}
+@keyframes sombra{
+  0%,56%,100%{box-shadow:0 .3rem .8rem rgba(17,27,33,.28)}
+  66%{box-shadow:0 .75rem 1.2rem rgba(17,27,33,.16)}
+  76%{box-shadow:0 .25rem .7rem rgba(17,27,33,.3)}}
+@media (prefers-reduced-motion:reduce){.pedir,.wa{animation:none}}
 </style>
 </head>
 <body>
@@ -82,10 +93,11 @@ mark{background:linear-gradient(transparent 58%,#ffc94d 58%);color:inherit;paddi
 <h1 class="alta">Perros y <span>asados</span></h1>
 <a class="menu" href="https://wa.me/573128086351?text=Hola%2C%20quiero%20hacer%20un%20pedido%20%F0%9F%94%A5" aria-label="Pedir por WhatsApp: perro a 3.000, perro especial a 5.000, asado con patacón a 12.000"><span class="plato"><picture><source srcset="img/perro-normal.avif" type="image/avif"><img src="img/perro-normal.png" alt=""></picture><span class="nombre">Perro</span><b class="precio alta">3.000</b></span><span class="plato"><picture><source srcset="img/perro-especial.avif" type="image/avif"><img src="img/perro-especial.png" alt=""></picture><span class="nombre">Perro especial</span><b class="precio alta">5.000</b></span><span class="plato"><picture><source srcset="img/asado.avif" type="image/avif"><img src="img/asado.png" alt=""></picture><span class="nombre">Asado con patacón</span><b class="precio alta">12.000</b></span>
 <span class="plato oferta"><span class="icono">🛵</span>
-<span class="nombre">Domicilio <mark>gratis</mark> desde 4 perros</span></span>
+<span class="nombre">Domicilio <mark>gratis</mark> desde 4 perros
+<small>Tienen que ser perros especiales</small></span></span>
 </a>
-<a class="wa" href="https://wa.me/573128086351?text=Hola%2C%20quiero%20hacer%20un%20pedido%20%F0%9F%94%A5"><img src="img/whatsapp.svg" alt="" width="40" height="40">
-<span><b>Pedir por WhatsApp</b><small>Presiona aquí</small></span></a>
+<a class="pedir" href="https://wa.me/573128086351?text=Hola%2C%20quiero%20hacer%20un%20pedido%20%F0%9F%94%A5" aria-label="Pedir por WhatsApp"><span class="pista">Presiona aquí para pedir</span>
+<span class="wa"><img src="img/whatsapp.svg" alt="" width="40" height="40"><b>Pedir por WhatsApp</b></span></a>
 </section>
 </main>
 </body>
