@@ -34,27 +34,32 @@ a:focus-visible{outline:3px solid #e8461e;outline-offset:3px}
 .pueblo{background:#ffb020;color:#1c1714;border-radius:99px;padding:.32rem .75rem .22rem;font-size:1rem;
         letter-spacing:.05em;line-height:1}
 .hoja{position:relative;z-index:1;flex:1 0 auto;display:flex;flex-direction:column;margin-top:-1.4rem;
-      padding:1.2rem 1.25rem calc(.8rem + env(safe-area-inset-bottom));background:#fffaf3;
+      padding:1.2rem 1.25rem calc(1rem + env(safe-area-inset-bottom));background:#fffaf3;
       border-radius:1.4rem 1.4rem 0 0;box-shadow:0 -.5rem 1.5rem rgba(0,0,0,.3)}
 h1{font-size:2.5rem;line-height:1}
 h1 span{color:#e8461e}
 .menu{display:block;margin:.5rem 0 .9rem;transition:opacity .15s}
 .menu:active{opacity:.7}
 .plato{display:flex;align-items:center;gap:.8rem;padding:.3rem 0;border-bottom:1px solid #efe3d2}
-.plato img,.icono{width:2.3rem;height:2.3rem;border-radius:50%;flex:none}
-.plato img{object-fit:cover}
+.plato picture{display:block;width:3.6rem;height:2.5rem;flex:none}
+.plato img{display:block;width:100%;height:100%;object-fit:contain;
+           filter:drop-shadow(0 .15rem .2rem rgba(60,30,10,.28))}
 .nombre{flex:1;font-size:1.05rem;font-weight:700}
 .precio{font-size:1.5rem;line-height:1}
 .oferta{border:0;border-radius:.9rem;background:#fff0d4;margin:.55rem -.5rem 0;padding:.3rem .5rem}
-.icono{display:grid;place-items:center;background:#ffb020;font-size:1.15rem}
+.icono{width:2.3rem;height:2.3rem;margin:0 .65rem;flex:none;display:grid;place-items:center;border-radius:50%;
+       background:#ffb020;font-size:1.15rem}
 mark{background:linear-gradient(transparent 58%,#ffc94d 58%);color:inherit;padding:0 .08em}
-.wa{position:sticky;bottom:calc(.8rem + env(safe-area-inset-bottom));margin-top:auto;display:flex;align-items:center;
+/* letra blanca sobre el verde de WhatsApp, como el botón oficial; ese par contrasta poco (2 a 1), así que va en
+   negrita y con una sombra verde oscura que la despega del fondo */
+.wa{position:sticky;bottom:calc(1rem + env(safe-area-inset-bottom));margin-top:auto;display:flex;align-items:center;
     justify-content:center;gap:.7rem;min-height:4.2rem;padding:.55rem 1.2rem;border-radius:99px;background:#25d366;
-    color:#111b21;box-shadow:0 .3rem .8rem rgba(17,27,33,.28);animation:brinca 2.6s ease-in-out 1s infinite}
+    color:#fff;text-shadow:0 .06rem .2rem rgba(0,64,28,.5);box-shadow:0 .3rem .8rem rgba(17,27,33,.28);
+    animation:brinca 2.6s ease-in-out 1s infinite}
 .wa img{width:2.2rem;height:2.2rem;flex:none}
 .wa span{display:flex;flex-direction:column;line-height:1.1}
 .wa b{font-size:1.4rem;font-weight:800}
-.wa small{font-size:.92rem;font-weight:700}
+.wa small{font-size:.95rem;font-weight:700}
 .wa:hover{filter:brightness(1.05)}
 .wa:active{animation:none;transform:scale(.97)}
 /* un brinco corto, con un rebote chico, y quieto el resto del tiempo; la sombra se aleja cuando sube */
@@ -65,7 +70,6 @@ mark{background:linear-gradient(transparent 58%,#ffc94d 58%);color:inherit;paddi
   84%{transform:translateY(-.14rem)}
   91%{transform:translateY(0)}}
 @media (prefers-reduced-motion:reduce){.wa{animation:none}}
-.horario{text-align:center;font-size:.85rem;color:#6b5d52;margin-top:.5rem}
 </style>
 </head>
 <body>
@@ -73,16 +77,15 @@ mark{background:linear-gradient(transparent 58%,#ffc94d 58%);color:inherit;paddi
 <a class="portada" href="https://wa.me/573128086351?text=Hola%2C%20quiero%20hacer%20un%20pedido%20%F0%9F%94%A5" tabindex="-1" aria-hidden="true">
 <img class="foto" src="img/perro-y-asado.jpg" alt="" width="800" height="800" fetchpriority="high"></a>
 <header class="arriba"><img class="logo" src="img/logo.png" alt="Brasadog" width="600" height="175">
-<span class="pueblo alta">📍 Severá</span></header>
+<span class="pueblo alta">Severá</span></header>
 <section class="hoja">
 <h1 class="alta">Perros y <span>asados</span></h1>
-<a class="menu" href="https://wa.me/573128086351?text=Hola%2C%20quiero%20hacer%20un%20pedido%20%F0%9F%94%A5" aria-label="Pedir por WhatsApp: perro a 3.000, perro especial a 5.000, asado con patacón a 12.000"><span class="plato"><img src="img/perro-normal.jpg" alt="" width="144" height="144"><span class="nombre">Perro</span><b class="precio alta">3.000</b></span><span class="plato"><img src="img/perro-especial.jpg" alt="" width="144" height="144"><span class="nombre">Perro especial</span><b class="precio alta">5.000</b></span><span class="plato"><img src="img/asado.jpg" alt="" width="144" height="144"><span class="nombre">Asado con patacón</span><b class="precio alta">12.000</b></span>
+<a class="menu" href="https://wa.me/573128086351?text=Hola%2C%20quiero%20hacer%20un%20pedido%20%F0%9F%94%A5" aria-label="Pedir por WhatsApp: perro a 3.000, perro especial a 5.000, asado con patacón a 12.000"><span class="plato"><picture><source srcset="img/perro-normal.avif" type="image/avif"><img src="img/perro-normal.png" alt=""></picture><span class="nombre">Perro</span><b class="precio alta">3.000</b></span><span class="plato"><picture><source srcset="img/perro-especial.avif" type="image/avif"><img src="img/perro-especial.png" alt=""></picture><span class="nombre">Perro especial</span><b class="precio alta">5.000</b></span><span class="plato"><picture><source srcset="img/asado.avif" type="image/avif"><img src="img/asado.png" alt=""></picture><span class="nombre">Asado con patacón</span><b class="precio alta">12.000</b></span>
 <span class="plato oferta"><span class="icono">🛵</span>
 <span class="nombre">Domicilio <mark>gratis</mark> desde 4 perros</span></span>
 </a>
 <a class="wa" href="https://wa.me/573128086351?text=Hola%2C%20quiero%20hacer%20un%20pedido%20%F0%9F%94%A5"><img src="img/whatsapp.svg" alt="" width="40" height="40">
-<span><b>Pedir por WhatsApp</b><small>312 808 6351</small></span></a>
-<p class="horario">Miércoles a domingo, de 5 a 11 de la noche</p>
+<span><b>Pedir por WhatsApp</b><small>Presiona aquí</small></span></a>
 </section>
 </main>
 </body>
