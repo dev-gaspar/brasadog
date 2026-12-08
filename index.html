@@ -4,77 +4,74 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Brasadog · Perros y asados en Severá</title>
-<meta name="description" content="Perro normal a 3.000, perro especial a 5.000, asado de cerdo a 12.000. Domicilios en Severá. Pide por WhatsApp al 312 808 6351.">
+<meta name="description" content="Perro a 3.000, especial a 5.000, asado con patacón a 12.000. Domicilio gratis desde 4 perros. Pide por WhatsApp al 312 808 6351.">
 <meta property="og:title" content="Brasadog · Perros y asados en Severá">
-<meta property="og:description" content="Perro normal a 3.000, perro especial a 5.000, asado de cerdo a 12.000. Domicilios en Severá. Pide por WhatsApp al 312 808 6351.">
+<meta property="og:description" content="Perro a 3.000, especial a 5.000, asado con patacón a 12.000. Domicilio gratis desde 4 perros. Pide por WhatsApp al 312 808 6351.">
 <meta property="og:image" content="https://dev-gaspar.github.io/brasadog/img/perro-y-asado.jpg">
 <meta property="og:url" content="https://dev-gaspar.github.io/brasadog/">
 <meta name="theme-color" content="#1c1714">
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
-html{background:#1c1714;font-size:clamp(11px,min(4.3vw,2.55vh),18px);font-size:clamp(11px,min(4.3vw,2.55dvh),18px)}
-body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:#fff4e2;line-height:1.25}
+html{background:#1c1714;-webkit-text-size-adjust:100%;text-size-adjust:100%;
+     font-size:clamp(11px,min(4.3vw,2.55vh),18px);font-size:clamp(11px,min(4.3vw,2.55dvh),18px)}
+body{font-family:"Avenir Next",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:#fff4e2;line-height:1.2;
+     -webkit-font-smoothing:antialiased;-webkit-tap-highlight-color:transparent}
 a{color:inherit;text-decoration:none}
-a:focus-visible{outline:3px solid #ffd166;outline-offset:2px}
-.pantalla{max-width:34rem;margin:0 auto;min-height:100vh;min-height:100dvh;display:flex;flex-direction:column;
-          gap:.5rem;padding:.6rem .75rem calc(.6rem + env(safe-area-inset-bottom))}
-.portada{position:relative;isolation:isolate;flex:1 0 auto;min-height:9rem;display:flex;flex-direction:column;
-         gap:.3rem;border-radius:1rem;overflow:hidden;padding:.7rem .8rem}
-.fondo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-1}
-.portada::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,
-                rgba(28,23,20,.6),rgba(28,23,20,.15) 35%,rgba(28,23,20,.8) 72%,#1c1714)}
-.arriba{display:flex;align-items:center;justify-content:space-between;gap:.5rem;margin-bottom:auto}
-.logo{height:2.4rem;width:auto;max-width:65%}
-.pueblo{background:#ffb020;color:#1c1714;font-weight:800;border-radius:99px;padding:.25rem .7rem;font-size:.85rem;
-        text-transform:uppercase;letter-spacing:.04em;white-space:nowrap}
-h1{font-size:1.9rem;line-height:1;font-weight:900;text-transform:uppercase;text-shadow:0 2px 12px rgba(0,0,0,.6)}
-h1 span{color:#ffb020}
-.horario{color:#ffd166;font-weight:700;font-size:.9rem;text-shadow:0 1px 8px rgba(0,0,0,.8)}
-.menu{display:flex;flex-direction:column;gap:.4rem}
-.plato,.domicilios{display:flex;align-items:center;gap:.55rem;background:#2a221d;border-radius:.9rem;
-                   padding:.35rem .45rem}
-.plato>img{width:3.1rem;height:3.1rem;border-radius:50%;object-fit:cover;flex:none}
-.txt{flex:1;min-width:0}
-.plato b{display:flex;justify-content:space-between;align-items:baseline;gap:.4rem;font-size:1.02rem}
-.precio{color:#ffd166;white-space:nowrap}
-.plato small{display:block;color:#e9dccb;font-size:.74rem;line-height:1.2;margin-top:.1rem}
-.pedir{flex:none;display:flex;align-items:center;gap:.3rem;border:1.5px solid #25d366;color:#25d366;
-       border-radius:99px;padding:.3rem .55rem;font-size:.8rem;font-weight:800}
-.pedir img{width:1.15rem;height:1.15rem}
-.bebidas{color:#e9dccb;font-size:.85rem;padding:0 .2rem}
-.domicilios{padding:.45rem .55rem}
-.domicilios .txt{font-size:.82rem;line-height:1.3}
-.domicilios .txt b{color:#ffd166}
-.domicilios .txt .gratis{color:#ffb020}
-.donde{color:#e9dccb;font-size:.78rem;line-height:1.3;padding:0 .2rem}
-.donde a{color:#ffd166;font-weight:700;text-decoration:underline;white-space:nowrap}
-.wa{position:sticky;bottom:calc(.6rem + env(safe-area-inset-bottom));display:flex;align-items:center;
-    justify-content:center;gap:.6rem;background:#25d366;color:#111b21;border-radius:1rem;padding:.55rem .9rem;
-    box-shadow:0 .5rem 1.5rem rgba(0,0,0,.45)}
-.wa img{width:2.1rem;height:2.1rem;flex:none}
+a:focus-visible{outline:3px solid #ffd166;outline-offset:3px}
+.alta{font-family:Futura,"Avenir Next Condensed",Bahnschrift,"sans-serif-condensed","Roboto Condensed","Arial Narrow",
+      sans-serif;font-stretch:condensed;font-weight:800;text-transform:uppercase}
+.pantalla{max-width:30rem;margin:0 auto;min-height:100vh;min-height:100dvh;display:flex;flex-direction:column;
+          padding:.7rem .8rem calc(.7rem + env(safe-area-inset-bottom))}
+.arriba{display:flex;justify-content:center;align-items:center;gap:.7rem}
+.logo{height:2.3rem;width:auto}
+.pueblo{background:#ffb020;color:#1c1714;border-radius:99px;padding:.3rem .8rem .2rem;font-size:1.05rem;
+        letter-spacing:.06em;line-height:1}
+h1{position:relative;z-index:1;font-size:3.6rem;line-height:.88;text-align:center;margin-top:.55rem;
+   text-shadow:0 .3rem 1.2rem rgba(0,0,0,.7)}
+h1 span{display:block;color:#ffb020}
+.menu{flex:1 1 0;min-height:13rem;display:flex;flex-direction:column;margin:-1rem -.8rem 0}
+.foto{--v:linear-gradient(transparent,#000 14%,#000 70%,transparent);position:relative;flex:1 1 0;overflow:hidden;
+      -webkit-mask-image:var(--v);mask-image:var(--v)}
+.foto img{position:absolute;left:0;width:100%;height:auto;top:max(50% - min(50vw,15rem),100% - min(100vw,30rem));
+          -webkit-mask-image:linear-gradient(transparent,#000 20%);mask-image:linear-gradient(transparent,#000 20%)}
+.precios{position:relative;display:grid;grid-template-columns:1fr 1fr 1.6fr;gap:.45rem;padding:0 .8rem;
+         margin-top:-2.3rem}
+.precio{display:flex;flex-direction:column;justify-content:center;align-items:center;gap:.12rem;text-align:center;
+        background:rgba(28,23,20,.86);border:1px solid rgba(255,176,32,.4);border-radius:.8rem;padding:.4rem .2rem}
+.precio small{font-size:.8rem;font-weight:700;line-height:1.1}
+.precio b{font-size:1.6rem;line-height:1;color:#ffb020}
+.oferta{text-align:center;font-size:1.05rem;font-weight:700;margin-top:.8rem}
+.oferta b{color:#ffb020}
+.wa{position:sticky;bottom:calc(.7rem + env(safe-area-inset-bottom));margin-top:.5rem;display:flex;
+    align-items:center;justify-content:center;gap:.7rem;min-height:4.4rem;padding:.6rem 1.2rem;border-radius:99px;
+    background:#25d366;color:#111b21;box-shadow:0 .5rem 1.5rem rgba(0,0,0,.5);transition:transform .1s}
+.wa:active{transform:scale(.97)}
+.wa img{width:2.3rem;height:2.3rem;flex:none}
 .wa span{display:flex;flex-direction:column;line-height:1.1}
-.wa b{font-size:1.3rem;font-weight:800}
-.wa small{font-size:.85rem;font-weight:700}
+.wa b{font-size:1.45rem;font-weight:800}
+.wa small{font-size:.95rem;font-weight:700}
+.horario{text-align:center;font-size:.85rem;color:#e9dccb;margin-top:.45rem}
+/* en el computador la foto no llega a los bordes de la pantalla: que se desvanezca también por los lados */
+@media (min-width:600px){.foto{--h:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent);
+  -webkit-mask-image:var(--h),var(--v);-webkit-mask-composite:source-in;mask-image:var(--h),var(--v);
+  mask-composite:intersect}}
 </style>
 </head>
 <body>
 <main class="pantalla">
-<header class="portada">
-<img class="fondo" src="img/perro-y-asado.jpg" alt="" width="800" height="800">
-<div class="arriba"><img class="logo" src="img/logo.png" alt="Brasadog, perros y asados" width="800" height="234">
-<span class="pueblo">📍 Severá</span></div>
-<h1>Perros y asados <span>en Severá</span></h1>
-<p class="horario">Miércoles a domingo, de 5 a 11 de la noche</p>
+<header>
+<div class="arriba"><img class="logo" src="img/logo.png" alt="Brasadog" width="600" height="175">
+<span class="pueblo alta">📍 Severá</span></div>
+<h1 class="alta">Perros y <span>asados</span></h1>
 </header>
-<section class="menu" aria-label="Menú">
-<a class="plato" href="https://wa.me/573128086351?text=Hola%2C%20quiero%20hacer%20un%20pedido%20%F0%9F%94%A5"><img src="img/perro-normal.jpg" alt="" width="96" height="96"><span class="txt"><b><span>Perro normal</span><span class="precio">3.000</span></b><small>Mini perro con queso costeño, papa ripio, cebolla y salsas.</small></span><span class="pedir"><img src="img/Digital_Glyph_Green_RGB_2026.svg" alt="" width="18" height="18">Pedir</span></a><a class="plato" href="https://wa.me/573128086351?text=Hola%2C%20quiero%20hacer%20un%20pedido%20%F0%9F%94%A5"><img src="img/perro-especial.jpg" alt="" width="96" height="96"><span class="txt"><b><span>Perro especial</span><span class="precio">5.000</span></b><small>Grande, con queso costeño, papa ripio, maíz, lechuga y salsas.</small></span><span class="pedir"><img src="img/Digital_Glyph_Green_RGB_2026.svg" alt="" width="18" height="18">Pedir</span></a><a class="plato" href="https://wa.me/573128086351?text=Hola%2C%20quiero%20hacer%20un%20pedido%20%F0%9F%94%A5"><img src="img/asado.jpg" alt="" width="96" height="96"><span class="txt"><b><span>Asado de cerdo</span><span class="precio">12.000</span></b><small>Con patacón y ensalada.</small></span><span class="pedir"><img src="img/Digital_Glyph_Green_RGB_2026.svg" alt="" width="18" height="18">Pedir</span></a>
-<p class="bebidas">🥤 Bebidas frías: Coca-Cola o jugo, a 2.500</p>
-</section>
-<a class="domicilios" href="https://wa.me/573128086351?text=Hola%2C%20quiero%20hacer%20un%20pedido%20%F0%9F%94%A5"><span class="txt">🛵 Domicilios: Severá y Berenjena <b>2.000</b> · Chorrillo y Loveremos <b>3.000</b><br>
-<b class="gratis">¡Domicilio gratis desde 4 perros!</b> O pasa por tu pedido.</span><span class="pedir"><img src="img/Digital_Glyph_Green_RGB_2026.svg" alt="" width="18" height="18">Pedir</span></a>
-<p class="donde">📍 Al lado del tanque elevado del antiguo acueducto, sobre la carretera, en Severá. <a href="https://maps.app.goo.gl/8jUugVuRy4kmg43H6">Ver mapa</a></p>
-<a class="wa" href="https://wa.me/573128086351?text=Hola%2C%20quiero%20hacer%20un%20pedido%20%F0%9F%94%A5"><img src="img/Digital_Glyph_Black_RGB_2026.svg" alt="" width="40" height="40">
+<a class="menu" href="https://wa.me/573128086351?text=Hola%2C%20quiero%20hacer%20un%20pedido%20%F0%9F%94%A5" aria-label="Pedir por WhatsApp: perro a 3.000, especial a 5.000, asado con patacón a 12.000">
+<span class="foto"><img src="img/perro-y-asado.jpg" alt="" width="800" height="800" fetchpriority="high"></span>
+<span class="precios"><span class="precio"><small>Perro</small><b class="alta">3.000</b></span><span class="precio"><small>Especial</small><b class="alta">5.000</b></span><span class="precio"><small>Asado con patacón</small><b class="alta">12.000</b></span></span>
+</a>
+<p class="oferta">🛵 Domicilio <b>gratis</b> desde 4 perros</p>
+<a class="wa" href="https://wa.me/573128086351?text=Hola%2C%20quiero%20hacer%20un%20pedido%20%F0%9F%94%A5"><img src="img/whatsapp.svg" alt="" width="40" height="40">
 <span><b>Pedir por WhatsApp</b><small>312 808 6351</small></span></a>
+<p class="horario">Miércoles a domingo, de 5 a 11 de la noche</p>
 </main>
 </body>
 </html>
