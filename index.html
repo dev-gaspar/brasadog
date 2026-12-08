@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Brasadog · Perros y asados en Severá</title>
-<meta name="description" content="Perro a 3.000, especial a 5.000, asado con patacón a 12.000. Domicilio gratis desde 4 perros. Pide por WhatsApp al 312 808 6351.">
+<meta name="description" content="Perro a 3.000, perro especial a 5.000, asado con patacón a 12.000. Domicilio gratis desde 4 perros. Pide por WhatsApp al 312 808 6351.">
 <meta property="og:title" content="Brasadog · Perros y asados en Severá">
-<meta property="og:description" content="Perro a 3.000, especial a 5.000, asado con patacón a 12.000. Domicilio gratis desde 4 perros. Pide por WhatsApp al 312 808 6351.">
+<meta property="og:description" content="Perro a 3.000, perro especial a 5.000, asado con patacón a 12.000. Domicilio gratis desde 4 perros. Pide por WhatsApp al 312 808 6351.">
 <meta property="og:image" content="https://dev-gaspar.github.io/brasadog/img/perro-y-asado.jpg">
 <meta property="og:url" content="https://dev-gaspar.github.io/brasadog/">
 <meta name="theme-color" content="#1c1714">
@@ -14,64 +14,76 @@
 *{box-sizing:border-box;margin:0;padding:0}
 html{background:#1c1714;-webkit-text-size-adjust:100%;text-size-adjust:100%;
      font-size:clamp(11px,min(4.3vw,2.55vh),18px);font-size:clamp(11px,min(4.3vw,2.55dvh),18px)}
-body{font-family:"Avenir Next",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:#fff4e2;line-height:1.2;
+body{font-family:"Avenir Next",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:#1c1714;line-height:1.2;
      -webkit-font-smoothing:antialiased;-webkit-tap-highlight-color:transparent}
 a{color:inherit;text-decoration:none}
-a:focus-visible{outline:3px solid #ffd166;outline-offset:3px}
+a:focus-visible{outline:3px solid #e8461e;outline-offset:3px}
 .alta{font-family:Futura,"Avenir Next Condensed",Bahnschrift,"sans-serif-condensed","Roboto Condensed","Arial Narrow",
       sans-serif;font-stretch:condensed;font-weight:800;text-transform:uppercase}
-.pantalla{max-width:30rem;margin:0 auto;min-height:100vh;min-height:100dvh;display:flex;flex-direction:column;
-          padding:.7rem .8rem calc(.7rem + env(safe-area-inset-bottom))}
-.arriba{display:flex;justify-content:center;align-items:center;gap:.7rem}
-.logo{height:2.3rem;width:auto}
-.pueblo{background:#ffb020;color:#1c1714;border-radius:99px;padding:.3rem .8rem .2rem;font-size:1.05rem;
-        letter-spacing:.06em;line-height:1}
-h1{position:relative;z-index:1;font-size:3.6rem;line-height:.88;text-align:center;margin-top:.55rem;
-   text-shadow:0 .3rem 1.2rem rgba(0,0,0,.7)}
-h1 span{display:block;color:#ffb020}
-.menu{flex:1 1 0;min-height:13rem;display:flex;flex-direction:column;margin:-1rem -.8rem 0}
-.foto{--v:linear-gradient(transparent,#000 14%,#000 70%,transparent);position:relative;flex:1 1 0;overflow:hidden;
-      -webkit-mask-image:var(--v);mask-image:var(--v)}
-.foto img{position:absolute;left:0;width:100%;height:auto;top:max(50% - min(50vw,15rem),100% - min(100vw,30rem));
-          -webkit-mask-image:linear-gradient(transparent,#000 20%);mask-image:linear-gradient(transparent,#000 20%)}
-.precios{position:relative;display:grid;grid-template-columns:1fr 1fr 1.6fr;gap:.45rem;padding:0 .8rem;
-         margin-top:-2.3rem}
-.precio{display:flex;flex-direction:column;justify-content:center;align-items:center;gap:.12rem;text-align:center;
-        background:rgba(28,23,20,.86);border:1px solid rgba(255,176,32,.4);border-radius:.8rem;padding:.4rem .2rem}
-.precio small{font-size:.8rem;font-weight:700;line-height:1.1}
-.precio b{font-size:1.6rem;line-height:1;color:#ffb020}
-.oferta{text-align:center;font-size:1.05rem;font-weight:700;margin-top:.8rem}
-.oferta b{color:#ffb020}
-.wa{position:sticky;bottom:calc(.7rem + env(safe-area-inset-bottom));margin-top:.5rem;display:flex;
-    align-items:center;justify-content:center;gap:.7rem;min-height:4.4rem;padding:.6rem 1.2rem;border-radius:99px;
-    background:#25d366;color:#111b21;box-shadow:0 .5rem 1.5rem rgba(0,0,0,.5);transition:transform .1s}
-.wa:active{transform:scale(.97)}
-.wa img{width:2.3rem;height:2.3rem;flex:none}
+.pantalla{position:relative;max-width:30rem;margin:0 auto;min-height:100vh;min-height:100dvh;display:flex;
+          flex-direction:column;background:#fffaf3}
+.portada{position:relative;display:block;flex:1000 1 0;min-height:11rem;max-height:min(100vw,30rem);
+         overflow:hidden;background:#1c1714}
+.portada::after{content:"";position:absolute;inset:0;background:linear-gradient(rgba(16,12,10,.75),
+                rgba(16,12,10,0) 34%,rgba(16,12,10,0) 70%,rgba(16,12,10,.45))}
+.foto{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 30%;
+      filter:saturate(1.08) contrast(1.05)}
+.arriba{position:absolute;z-index:2;top:0;left:0;right:0;display:flex;justify-content:space-between;
+        align-items:center;padding:.85rem 1.25rem}
+.logo{height:2.2rem;width:auto}
+.pueblo{background:#ffb020;color:#1c1714;border-radius:99px;padding:.32rem .75rem .22rem;font-size:1rem;
+        letter-spacing:.05em;line-height:1}
+.hoja{position:relative;z-index:1;flex:1 0 auto;display:flex;flex-direction:column;margin-top:-1.4rem;
+      padding:1.2rem 1.25rem calc(.8rem + env(safe-area-inset-bottom));background:#fffaf3;
+      border-radius:1.4rem 1.4rem 0 0;box-shadow:0 -.5rem 1.5rem rgba(0,0,0,.3)}
+h1{font-size:2.5rem;line-height:1}
+h1 span{color:#e8461e}
+.menu{display:block;margin:.5rem 0 .9rem;transition:opacity .15s}
+.menu:active{opacity:.7}
+.plato{display:flex;align-items:center;gap:.8rem;padding:.3rem 0;border-bottom:1px solid #efe3d2}
+.plato img,.icono{width:2.3rem;height:2.3rem;border-radius:50%;flex:none}
+.plato img{object-fit:cover}
+.nombre{flex:1;font-size:1.05rem;font-weight:700}
+.precio{font-size:1.5rem;line-height:1}
+.oferta{border:0;border-radius:.9rem;background:#fff0d4;margin:.55rem -.5rem 0;padding:.3rem .5rem}
+.icono{display:grid;place-items:center;background:#ffb020;font-size:1.15rem}
+mark{background:linear-gradient(transparent 58%,#ffc94d 58%);color:inherit;padding:0 .08em}
+.wa{position:sticky;bottom:calc(.8rem + env(safe-area-inset-bottom));margin-top:auto;display:flex;align-items:center;
+    justify-content:center;gap:.7rem;min-height:4.2rem;padding:.55rem 1.2rem;border-radius:99px;background:#25d366;
+    color:#111b21;box-shadow:0 .3rem .8rem rgba(17,27,33,.28);animation:brinca 2.6s ease-in-out 1s infinite}
+.wa img{width:2.2rem;height:2.2rem;flex:none}
 .wa span{display:flex;flex-direction:column;line-height:1.1}
-.wa b{font-size:1.45rem;font-weight:800}
-.wa small{font-size:.95rem;font-weight:700}
-.horario{text-align:center;font-size:.85rem;color:#e9dccb;margin-top:.45rem}
-/* en el computador la foto no llega a los bordes de la pantalla: que se desvanezca también por los lados */
-@media (min-width:600px){.foto{--h:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent);
-  -webkit-mask-image:var(--h),var(--v);-webkit-mask-composite:source-in;mask-image:var(--h),var(--v);
-  mask-composite:intersect}}
+.wa b{font-size:1.4rem;font-weight:800}
+.wa small{font-size:.92rem;font-weight:700}
+.wa:hover{filter:brightness(1.05)}
+.wa:active{animation:none;transform:scale(.97)}
+/* un brinco corto, con un rebote chico, y quieto el resto del tiempo; la sombra se aleja cuando sube */
+@keyframes brinca{
+  0%,56%,100%{transform:translateY(0);box-shadow:0 .3rem .8rem rgba(17,27,33,.28)}
+  66%{transform:translateY(-.45rem);box-shadow:0 .75rem 1.2rem rgba(17,27,33,.16)}
+  76%{transform:translateY(0) scale(1.015,.97);box-shadow:0 .25rem .7rem rgba(17,27,33,.3)}
+  84%{transform:translateY(-.14rem)}
+  91%{transform:translateY(0)}}
+@media (prefers-reduced-motion:reduce){.wa{animation:none}}
+.horario{text-align:center;font-size:.85rem;color:#6b5d52;margin-top:.5rem}
 </style>
 </head>
 <body>
 <main class="pantalla">
-<header>
-<div class="arriba"><img class="logo" src="img/logo.png" alt="Brasadog" width="600" height="175">
-<span class="pueblo alta">📍 Severá</span></div>
+<a class="portada" href="https://wa.me/573128086351?text=Hola%2C%20quiero%20hacer%20un%20pedido%20%F0%9F%94%A5" tabindex="-1" aria-hidden="true">
+<img class="foto" src="img/perro-y-asado.jpg" alt="" width="800" height="800" fetchpriority="high"></a>
+<header class="arriba"><img class="logo" src="img/logo.png" alt="Brasadog" width="600" height="175">
+<span class="pueblo alta">📍 Severá</span></header>
+<section class="hoja">
 <h1 class="alta">Perros y <span>asados</span></h1>
-</header>
-<a class="menu" href="https://wa.me/573128086351?text=Hola%2C%20quiero%20hacer%20un%20pedido%20%F0%9F%94%A5" aria-label="Pedir por WhatsApp: perro a 3.000, especial a 5.000, asado con patacón a 12.000">
-<span class="foto"><img src="img/perro-y-asado.jpg" alt="" width="800" height="800" fetchpriority="high"></span>
-<span class="precios"><span class="precio"><small>Perro</small><b class="alta">3.000</b></span><span class="precio"><small>Especial</small><b class="alta">5.000</b></span><span class="precio"><small>Asado con patacón</small><b class="alta">12.000</b></span></span>
+<a class="menu" href="https://wa.me/573128086351?text=Hola%2C%20quiero%20hacer%20un%20pedido%20%F0%9F%94%A5" aria-label="Pedir por WhatsApp: perro a 3.000, perro especial a 5.000, asado con patacón a 12.000"><span class="plato"><img src="img/perro-normal.jpg" alt="" width="144" height="144"><span class="nombre">Perro</span><b class="precio alta">3.000</b></span><span class="plato"><img src="img/perro-especial.jpg" alt="" width="144" height="144"><span class="nombre">Perro especial</span><b class="precio alta">5.000</b></span><span class="plato"><img src="img/asado.jpg" alt="" width="144" height="144"><span class="nombre">Asado con patacón</span><b class="precio alta">12.000</b></span>
+<span class="plato oferta"><span class="icono">🛵</span>
+<span class="nombre">Domicilio <mark>gratis</mark> desde 4 perros</span></span>
 </a>
-<p class="oferta">🛵 Domicilio <b>gratis</b> desde 4 perros</p>
 <a class="wa" href="https://wa.me/573128086351?text=Hola%2C%20quiero%20hacer%20un%20pedido%20%F0%9F%94%A5"><img src="img/whatsapp.svg" alt="" width="40" height="40">
 <span><b>Pedir por WhatsApp</b><small>312 808 6351</small></span></a>
 <p class="horario">Miércoles a domingo, de 5 a 11 de la noche</p>
+</section>
 </main>
 </body>
 </html>
